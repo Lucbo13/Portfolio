@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>SAE 1.02 - Automatisation industrielle | Luc Bossert</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="sae.css">
+</head>
+<body>
+
+<header>
+    <nav class="container">
+        <h1 class="logo">Luc Bossert</h1>
+        <a href="index.html" class="back-link">← Retour au portfolio</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h2>SAE 1.02 - Automatisation d'un Process Industriel</h2>
+        <p>
+            Analyse, conception et automatisation d'un système industriel de convoyage
+            dans un contexte réel de fonderie.
+        </p>
+    </div>
+</section>
+
+<section class="content container fade-in">
+
+    <h3>🎯 Contexte et objectifs</h3>
+    <p>
+        Cette SAE s'inscrit dans un contexte industriel authentique :
+        l'automatisation d'un système de convoyage de sable utilisé en fonderie.
+        L'objectif était de comprendre le fonctionnement global du procédé,
+        d'analyser le cahier des charges, puis de concevoir les solutions
+        électriques et automatisées répondant aux contraintes industrielles.
+    </p>
+
+    <h3>📘 Étude préliminaire et analyse fonctionnelle</h3>
+    <p>
+        Le projet a débuté par une recherche documentaire sur les procédés de fonderie
+        afin de comprendre l'environnement industriel.
+        Une analyse fonctionnelle complète du système de convoyage a ensuite été réalisée,
+        servant de base à l'ensemble des choix techniques.
+    </p>
+
+    <div class="image-grid">
+        <img src="Sche carre.png" alt="Analyse fonctionnelle du système">
+        <img src="Fonderie.png" alt="Convoyeur de sable en fonderie">
+    </div>
+
+    <h3>⚡ Étude de la motorisation et départ moteur</h3>
+    <p>
+        Une partie importante de la SAE portait sur la motorisation électrique.
+        Nous avons étudié le moteur asynchrone triphasé, l'analyse de plaque signalétique,
+        les couplages étoile/triangle ainsi que les caractéristiques couple-vitesse.
+        Ces notions ont été mises en application à travers l'étude d'un coffret démarreur
+        pour un système d'irrigation agricole.
+    </p>
+
+    <div class="image-grid">
+        <img src="Irrig.png" alt="Schéma de départ moteur">
+        <img src="Coffret.png" alt="Coffret démarreur irrigation">
+    </div>
+
+    <h3>🧩 Schémas de puissance et de commande</h3>
+    <p>
+        Les schémas électriques de puissance et de commande du système de convoyage
+        ont été réalisés sur le logiciel Qelectrotech.
+        Ces schémas intègrent la commande des moteurs ainsi que l'automate Siemens S7-1200,
+        assurant le pilotage du procédé industriel.
+    </p>
+
+    <div class="image-grid">
+        <img src="Schema Entree.jpg" alt="Schéma de puissance">
+        <img src="Schema Pui.jpg" alt="Schéma de commande">
+    </div>
+
+    <h3>🖥️ Programmation automate et IHM</h3>
+    <p>
+        Le pilotage du système a été programmé sous TIA Portal.
+        Le travail a consisté à développer les équations de commande des convoyeurs,
+        ainsi qu'une interface homme-machine (IHM) permettant de visualiser les actions,
+        les états du système et la gestion des défauts
+        (thermique, disjoncteur, arrêt d'urgence).
+    </p>
+
+    <div class="image-grid">
+        <img src="Ecran de maintenance.png" alt="Programmation automate TIA Portal">
+        <img src="Ecran de production.png" alt="Interface homme-machine">
+    </div>
+
+    <h3>🔌 Câblage et mise en œuvre</h3>
+    <p>
+        En parallèle de la programmation, des travaux pratiques ont été réalisés,
+        incluant le câblage de boutons poussoirs sur les entrées TOR d'un automate S7-1200
+        et le pilotage d'un relais commandant un ventilateur.
+        Ces manipulations ont permis de relier concrètement la partie logicielle
+        à la partie matérielle.
+    </p>
+
+    <h3>✅ Compétences développées</h3>
+    <ul class="skills">
+        <li>Analyse fonctionnelle d'un système industriel</li>
+        <li>Étude et dimensionnement d'une motorisation électrique</li>
+        <li>Schémas de puissance et de commande</li>
+        <li>Programmation d'automate Siemens S7-1200</li>
+        <li>Développement d'IHM sous TIA Portal</li>
+        <li>Câblage industriel et tests fonctionnels</li>
+        <li>Travail en binôme</li>
+    </ul>
+
+</section>
+
+<footer>
+    <p>© 2025 Luc Bossert — SAE 1.02 Automatisation</p>
+</footer>
+
+<script src="sae.js"></script>
+</body>
+</html>

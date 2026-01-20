@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>SAE 101 – Robotique | Luc Bossert</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="sae.css">
+</head>
+<body>
+
+<header>
+    <nav class="container">
+        <h1 class="logo">Luc Bossert</h1>
+        <a href="index.html" class="back-link">← Retour au portfolio</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h2>SAE 101 - Projet Robotique</h2>
+        <p>
+            Conception, analyse et réalisation des chaînes d'énergie et d'information
+            d'un robot mobile dans le cadre du BUT GEII.
+        </p>
+    </div>
+</section>
+
+<section class="content container fade-in">
+
+    <h3>🎯 Objectifs du projet</h3>
+    <p>
+        Cette SAE avait pour objectif de concevoir et analyser le fonctionnement d'un robot mobile
+        à travers l'étude de ses chaînes d'énergie et d'information.
+        Le projet s'est déroulé en plusieurs étapes progressives, allant de la découverte du système
+        jusqu'à la conception et la réalisation d'une carte électronique dédiée.
+    </p>
+
+    <h3>⚙️ Étape 1 - Analyse fonctionnelle du robot</h3>
+    <p>
+        Lors de la première étape, nous avons étudié l'architecture globale du robot
+        ainsi que le schéma structurel de la carte mère.
+        Nous avons conçu le schéma fonctionnel en identifiant les différentes fonctions du système,
+        notamment les chaînes d'énergie et d'information.
+    </p>
+
+    <div class="image-grid">
+        <img src="Schema fonctionel.jpg" alt="Schéma fonctionnel du robot">
+        <img src="schema structurel.jpg.jpg" alt="Schéma structurel du robot">
+    </div>
+
+    <h3>💡 Étape 2 - LEDs et capteurs infrarouges</h3>
+    <p>
+        Cette étape consistait à concevoir les schémas fonctionnels et structurels des LEDs
+        permettant d'indiquer l'état de fonctionnement du robot,
+        ainsi que la chaîne d'information des capteurs infrarouges latéraux.
+        Les circuits ont été dimensionnés, calculés puis testés sur platine d'essais.
+    </p>
+
+    <div class="image-grid">
+        <img src="capteur.jpeg" alt="Capteurs infrarouges">
+        <img src="test platine.jpg" alt="Tests sur platine d'essais">
+    </div>
+
+    <h3>🎤 Étape 3 - Chaîne d'information du microphone</h3>
+    <p>
+        Nous avons ensuite conçu la chaîne d'information du microphone afin de détecter un son,
+        comme un claquement de mains.
+        Cette étape a permis d'approfondir le traitement analogique du signal
+        et la validation du fonctionnement par des tests pratiques.
+    </p>
+
+    <h3>🧠 Étape 4 - Conception et réalisation de la carte fille</h3>
+    <p>
+        La dernière étape du projet consistait à concevoir la carte fille du robot sur KiCad,
+        incluant le schéma électronique et le routage du circuit imprimé.
+        La carte a ensuite été réalisée et assemblée par soudure des composants,
+        en respectant les contraintes techniques imposées.
+    </p>
+
+    <div class="image-grid">
+        <img src="Kicad.png" alt="Conception PCB sur KiCad">
+        <img src="carte fille.jpeg" alt="Carte fille réalisée">
+    </div>
+
+    <h3>✅ Compétences développées</h3>
+    <ul class="skills">
+        <li>Analyse fonctionnelle et structurelle d'un système</li>
+        <li>Chaînes d'énergie et d'information</li>
+        <li>Capteurs infrarouges et microphone</li>
+        <li>Calcul et dimensionnement de circuits électroniques</li>
+        <li>Conception de PCB sur KiCad</li>
+        <li>Travail en binôme et méthodologie de projet</li>
+    </ul>
+
+</section>
+
+<footer>
+    <p>© 2025 Luc Bossert — SAE 101 Robotique</p>
+</footer>
+
+<script src="sae.js"></script>
+</body>
+</html>
